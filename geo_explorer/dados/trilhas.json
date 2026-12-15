@@ -1,0 +1,98 @@
+{
+  "python": {
+    "nome": "Python",
+    "niveis": {
+      "iniciante": {
+        "horas": 8,
+        "modulos": ["Variáveis e tipos", "Condições e laços", "Funções e listas"],
+        "desafio": {
+          "titulo": "Calculadora de médias",
+          "enunciado": "Implemente uma função que recebe uma lista de notas de 0 a 10 e retorna a média aritmética.",
+          "criterios": ["Retorne 8.0 para [7, 8, 9].", "Rejeite listas vazias e notas fora do intervalo.", "Teste um caso válido e os dois tipos de entrada inválida."]
+        }
+      },
+      "intermediario": {
+        "horas": 12,
+        "modulos": ["Arquivos CSV", "Tratamento de erros", "Testes com unittest"],
+        "desafio": {
+          "titulo": "Resumo de despesas",
+          "enunciado": "Leia um CSV com as colunas categoria e valor e some as despesas por categoria.",
+          "criterios": ["Use Decimal para os valores monetários.", "Informe o número da linha em caso de valor inválido.", "Ordene o relatório pelo nome da categoria."]
+        }
+      },
+      "avancado": {
+        "horas": 16,
+        "modulos": ["Iteradores e geradores", "Processamento de arquivos grandes", "Testes de integração"],
+        "desafio": {
+          "titulo": "Agregador de eventos por fluxo",
+          "enunciado": "Leia eventos JSON Lines de um iterador e produza contagens agrupadas por tipo de evento.",
+          "criterios": ["Processe o fluxo uma linha por vez.", "Conte linhas inválidas separadamente.", "Valide o resultado usando um gerador de entrada."]
+        }
+      }
+    }
+  },
+  "javascript": {
+    "nome": "JavaScript",
+    "niveis": {
+      "iniciante": {
+        "horas": 8,
+        "modulos": ["Valores, operadores e condições", "Funções", "Arrays e objetos"],
+        "desafio": {
+          "titulo": "Filtro de livros",
+          "enunciado": "Escreva uma função que recebe uma lista de livros e um gênero e retorna os títulos correspondentes.",
+          "criterios": ["Ignore maiúsculas e minúsculas ao comparar gêneros.", "Mantenha a ordem original.", "Retorne um array vazio se nenhum livro corresponder."]
+        }
+      },
+      "intermediario": {
+        "horas": 12,
+        "modulos": ["Módulos ES", "Promises e async/await", "Teste de funções assíncronas"],
+        "desafio": {
+          "titulo": "Painel de estoque",
+          "enunciado": "Carregue uma lista de produtos com uma função assíncrona injetada e apresente os itens com menos de três unidades.",
+          "criterios": ["Ordene os itens pelo estoque crescente.", "Trate a rejeição da função de carregamento.", "Teste com dados e erros simulados."]
+        }
+      },
+      "avancado": {
+        "horas": 16,
+        "modulos": ["Concorrência com Promises", "Tratamento de falhas parciais", "Testes com node:test"],
+        "desafio": {
+          "titulo": "Fila com concorrência limitada",
+          "enunciado": "Implemente um executor de tarefas assíncronas com limite configurável de tarefas simultâneas.",
+          "criterios": ["Valide que o limite é um inteiro positivo.", "Devolva os resultados na ordem de entrada, com o status de cada tarefa.", "Teste que uma rejeição permite a execução das tarefas restantes."]
+        }
+      }
+    }
+  },
+  "sql": {
+    "nome": "SQL",
+    "niveis": {
+      "iniciante": {
+        "horas": 8,
+        "modulos": ["Tabelas e chaves", "SELECT e WHERE", "Ordenação com ORDER BY"],
+        "desafio": {
+          "titulo": "Catálogo de cursos ativos",
+          "enunciado": "No SQLite, consulte uma tabela cursos com id, titulo, horas e ativo e liste os cursos ativos com 10 horas ou mais.",
+          "criterios": ["Exiba apenas titulo e horas.", "Ordene por horas em ordem decrescente e por título em ordem crescente.", "Inclua um curso de exatamente 10 horas no teste."]
+        }
+      },
+      "intermediario": {
+        "horas": 12,
+        "modulos": ["JOIN", "GROUP BY e COUNT", "Agregações e valores nulos"],
+        "desafio": {
+          "titulo": "Inscrições por trilha",
+          "enunciado": "No SQLite, relacione trilhas e inscricoes por trilha_id e mostre a quantidade de inscrições de cada trilha.",
+          "criterios": ["Inclua trilhas com zero inscrições.", "Conte cada inscrição pelo seu identificador.", "Ordene pelo total decrescente com desempate pelo ID da trilha."]
+        }
+      },
+      "avancado": {
+        "horas": 16,
+        "modulos": ["CTEs", "Funções de janela", "Planos de consulta"],
+        "desafio": {
+          "titulo": "Ranking mensal de trilhas",
+          "enunciado": "No SQLite, conte as conclusões de cada trilha por mês e exiba as três primeiras posições de cada mês.",
+          "criterios": ["Use uma CTE para as contagens mensais.", "Use DENSE_RANK com partição por mês para manter empates.", "Teste pelo menos dois meses e um empate na terceira posição."]
+        }
+      }
+    }
+  }
+}
