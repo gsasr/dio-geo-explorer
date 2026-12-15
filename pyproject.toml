@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dio-geo-explorer"
+version = "1.0.0"
+description = "Trilhas fictícias, desafios de código e certificados para o portfólio DIO"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.29,<2"]
+
+[project.scripts]
+geo-explorer = "geo_explorer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["geo_explorer*"]
+
+[tool.setuptools.package-data]
+geo_explorer = ["dados/*.json"]
