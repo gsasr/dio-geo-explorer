@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geo-explorer": {
+      "command": "C:/caminho/geo-explorer/.venv/Scripts/python.exe",
+      "args": ["-m", "geo_explorer.servidor_mcp"]
+    }
+  }
+}
